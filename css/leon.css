@@ -253,11 +253,7 @@ body {
 .services .services-content .image img {
   width: 260px;
 }
-@media (max-width: 1199px) {
-  .image-column {
-    display: none;
-  }
-}
+
 /* Start Services  */
 /* Start Portfolio */
 .portfolio {
@@ -338,10 +334,13 @@ body {
   right: -150px;
 }
 @media (max-width: 991px) {
-  .about .about-content .image::before,
-  .about .about-content .image::after {
-    display: none;
+  .about .about-content .image::before {
+    display: block;
   }
+
+  .about .about-content .image::after {
+    display: block;
+ 
 }
 .about .about-content .image img {
   max-width: 100%;
