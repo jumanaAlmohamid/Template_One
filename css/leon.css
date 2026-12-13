@@ -340,7 +340,7 @@ body {
 
   .about .about-content .image::after {
     display: block;
- 
+  }
 }
 .about .about-content .image img {
   max-width: 100%;
